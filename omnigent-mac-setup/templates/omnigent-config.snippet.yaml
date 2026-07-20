@@ -1,0 +1,10 @@
+# Grok Build + Reasonix Custom ACP agents for Omnigent
+
+acp:
+  agents:
+    - name: Grok Build
+      command: grok agent stdio
+      model: grok-build
+    - name: Reasonix
+      command: reasonix acp
+      model: MiniMax-M3
