@@ -151,7 +151,7 @@ fi
 # ---------------------------------------------------------------------------
 echo ""
 echo "==> 合并 Omnigent config.yaml (Grok + Reasonix ACP)"
-python3 "${SCRIPT_DIR}/lib/merge_omnigent_config.py" \
+python3 "${SCRIPT_DIR}/scripts/merge_omnigent_config.py" \
   "${SCRIPT_DIR}/templates/omnigent-config.snippet.yaml" \
   "${OMNIGENT_CONFIG}"
 
