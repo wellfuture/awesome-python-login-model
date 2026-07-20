@@ -1,0 +1,9 @@
+# Grok Build + Reasonix Custom ACP agents for Omnigent
+# Merged into ~/.omnigent/config.yaml by setup.sh
+
+acp:
+  agents:
+    - name: Grok Build
+      command: grok agent stdio
+    - name: Reasonix
+      command: reasonix acp
